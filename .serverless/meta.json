@@ -1,0 +1,56 @@
+{
+  "D:\\order-service\\serverless.yml": {
+    "versionFramework": "4.21.1",
+    "servicePath": "D:\\order-service\\serverless.yml",
+    "serviceConfigFileName": "serverless.yml",
+    "service": {
+      "service": "order-service",
+      "frameworkVersion": "4",
+      "provider": {
+        "name": "aws",
+        "runtime": "nodejs20.x",
+        "region": "ap-south-1",
+        "stage": "dev",
+        "versionFunctions": true
+      },
+      "plugins": [
+        "serverless-offline"
+      ]
+    },
+    "provider": {
+      "name": "aws",
+      "runtime": "nodejs20.x",
+      "region": "ap-south-1",
+      "stage": "dev",
+      "versionFunctions": true
+    },
+    "dashboard": {
+      "isEnabledForService": false,
+      "requiredAuthentication": false,
+      "orgFeaturesInUse": null,
+      "orgObservabilityIntegrations": null,
+      "serviceAppId": null,
+      "serviceProvider": null,
+      "instanceParameters": null
+    },
+    "error": {
+      "message": "Serverless command \"offine\" not found. Did you mean \"offline\"? Run \"serverless help\" for a list of all available commands.",
+      "code": "UNRECOGNIZED_CLI_COMMAND"
+    },
+    "serviceRawFile": "service: order-service\r\nframeworkVersion: \"4\"\r\n\r\nprovider: \r\n name: aws\r\n runtime: nodejs20.x\r\n region: ap-south-1\r\n\r\nplugins: \r\n- serverless-offline",
+    "command": [
+      "offine"
+    ],
+    "options": {},
+    "orgId": "d6da164a-56b4-4252-a83b-cc2f1b6ae64e",
+    "orgName": "anilbabus",
+    "userId": "ttpXnZF2Ks5J7mCwQ2",
+    "userName": "anilbabus",
+    "serviceProviderAwsAccountId": "675348244678",
+    "serviceProviderAwsCfStackId": null,
+    "serviceProviderAwsCfStackCreated": null,
+    "serviceProviderAwsCfStackUpdated": null,
+    "serviceProviderAwsCfStackStatus": null,
+    "serviceProviderAwsCfStackOutputs": null
+  }
+}
